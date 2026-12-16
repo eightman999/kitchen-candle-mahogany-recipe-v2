@@ -1,11 +1,7 @@
 import os
 
 TEXT = (
-    "Inspired-by Mahogany Teakwood candle (my own blend, not the original formula): "
-    "melt 200 g soy wax to 70 C; off heat, stir in 16 g fragrance oil blended woody "
-    "with a lavender top (8% load); pour at 55 C into a 240 ml jar with one ECO-10 "
-    "wick (about 6 mm); rest 1 hour, cure 7 days. Safety: never leave a burning "
-    "candle unattended."
+    "Inspired-by Mahogany Teakwood candle - an original blend from its public notes (rich mahogany, black teakwood, dark oak, frosted lavender), not the proprietary formula. You need: 200 g soy wax flakes, 16 g woody fragrance oil with a lavender top note (8% load), one 240 ml jar, one ECO-10 wick (6 mm). Melt the wax in a double boiler to 70 C, take it off the heat, stir in the oil for 2 minutes, cool to 55 C, then pour slowly around the centred wick. Rest 1 hour at room temperature, trim the wick to 5 mm, and cure 7 days before lighting. Safety: burn only on a heat-proof surface, away from drafts, and never leave it unattended."
 )
 
 
